@@ -9,7 +9,7 @@
             ],
             "timeout": 300000,
             "env": {
-                "SUPABASE_ACCESS_TOKEN": "sbp_051fd12141e7a1b66d55cd01598d7dc052ea530e"
+                "SUPABASE_ACCESS_TOKEN": ""
             }
         }
     }
